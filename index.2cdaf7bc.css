@@ -1,0 +1,80 @@
+:root {
+  --blue-color: #00acdc;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: normal;
+  line-height: 15px;
+}
+
+.header {
+  box-sizing: border-box;
+  background-color: #fff;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 50px;
+  display: flex;
+}
+
+.logo__image {
+  width: 40px;
+  height: 40px;
+  display: block;
+}
+
+.nav {
+  align-items: center;
+  display: flex;
+}
+
+.nav__list {
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.nav__item + .nav__item {
+  margin-left: 20px;
+}
+
+.nav__link {
+  text-transform: uppercase;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+  text-decoration: none;
+  display: inline-flex;
+  position: relative;
+}
+
+.nav__link, .nav__link:visited {
+  color: #000;
+}
+
+.nav__link.is-active, .nav__link.is-active:visited {
+  color: var(--blue-color);
+}
+
+.nav__link.is-active:after {
+  content: "";
+  background-color: var(--blue-color);
+  border-radius: 2px;
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.nav__link:hover:not(.is-active) {
+  color: var(--blue-color);
+}
+/*# sourceMappingURL=index.2cdaf7bc.css.map */
